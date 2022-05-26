@@ -12,7 +12,7 @@ export default async function resolve(address) {
         url: `${HUB_URL}/graphql`,
         method: 'post',
         data: {
-          query: `query User { user(id: "${getAddress(address)}") { avatar } }`
+          query: `query { user(id: "${getAddress(address)}") { avatar } }`
         }
       })
     ).data.data.user;
